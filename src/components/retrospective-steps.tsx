@@ -56,15 +56,13 @@ export function RetrospectiveSteps({
             className="flex min-w-0 flex-1 cursor-pointer flex-col items-start gap-2 text-left"
           >
             <span
-              className={`h-1 w-full rounded-[2px] transition-colors duration-300 ease-out ${
-                isReached ? "bg-[#0066ff]" : "bg-[#70737c14]"
-              }`}
+              className={`h-1 w-full rounded-[2px] transition-colors duration-300 ease-out ${isReached ? "bg-[#0066ff]" : "bg-[#70737c14]"
+                }`}
             />
             <span
               style={labelStyle}
-              className={`w-full text-[13px] leading-[1.385] font-normal tracking-[0.2522px] whitespace-nowrap transition-colors duration-300 ease-out ${
-                isCurrent ? "text-[#171719]" : "text-[#2e2f33e0]"
-              }`}
+              className={`w-full text-[13px] leading-[1.385] font-normal tracking-[0.2522px] whitespace-nowrap transition-colors duration-300 ease-out ${isCurrent ? "text-[#171719]" : "text-[#2e2f33e0]"
+                }`}
             >
               {item.label}
             </span>
